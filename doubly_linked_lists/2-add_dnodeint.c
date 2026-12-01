@@ -2,7 +2,7 @@
 #include "lists.h"
 
 /**
- * dlistint_t - add a new node at dlistint_t
+ * add_dnodeint - add a new node at dlistint_t
  * @head: pointer to the first node of the list
  * @n: value of the new node
  *
