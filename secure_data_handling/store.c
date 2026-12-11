@@ -28,11 +28,16 @@ int store_add(store_t *st, session_t *s)
 		return (0);
 
 	if (store_get(st, s->id))
+	{
+		session_destroy(s);
 		return (0);
-
+	}
 	n = malloc(sizeof(*n));
 	if (!n)
+	{
+		session_destroy(s);
 		return (0);
+	}
 
 	n->sess = s;
 	n->next = st->head;
